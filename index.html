@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordena y Supera: Puzzle</title>
+<meta name="description" content="Ordena y Supera: Puzzle, juego de ordenar espíritus de luz por color en tubos de cristal. Disponible en Google Play.">
+<style>
+  :root {
+    --fondo: #120f2e;
+    --superficie: #1d1947;
+    --texto: #f3f1ff;
+    --suave: #b4afdc;
+    --acento: #ffcf4a;
+    --borde: #3a3475;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.55;
+  }
+  main { width: 100%; max-width: 520px; }
+  .tubos { display: flex; gap: 10px; margin-bottom: 28px; }
+  .tubo {
+    width: 34px; height: 96px;
+    border: 2px solid var(--borde);
+    border-radius: 6px 6px 17px 17px;
+    background: var(--superficie);
+    display: flex; flex-direction: column-reverse; gap: 3px; padding: 4px;
+  }
+  .tubo i { display: block; height: 18px; border-radius: 50%; }
+  .a { background: #ff6b8a; } .b { background: #4fd1c5; }
+  .c { background: #ffcf4a; } .d { background: #8f7bff; }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 12px; }
+  p { margin: 0 0 20px; color: var(--suave); }
+  .boton {
+    display: inline-block;
+    padding: 12px 22px;
+    background: var(--acento);
+    color: #241c00;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+  }
+  .boton:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--borde); font-size: .9rem; }
+  footer a { color: var(--suave); }
+</style>
+</head>
+<body>
+<main>
+  <div class="tubos" aria-hidden="true">
+    <div class="tubo"><i class="a"></i><i class="a"></i><i class="b"></i></div>
+    <div class="tubo"><i class="b"></i><i class="c"></i><i class="c"></i><i class="d"></i></div>
+    <div class="tubo"><i class="d"></i><i class="a"></i></div>
+    <div class="tubo"></div>
+  </div>
+
+  <h1>Ordena y Supera: Puzzle</h1>
+  <p>Mueve los espíritus de luz entre los tubos de cristal hasta que cada tubo tenga un solo color. Más de 300 niveles en modo Aventura, Mundos y reto diario.</p>
+
+  <a class="boton" href="https://play.google.com/store/apps/details?id=com.ordenaysupera.puzzle">Descargar en Google Play</a>
+
+  <footer>
+    <a href="/ordenaysupera/">Política de privacidad</a>
+  </footer>
+</main>
+</body>
+</html>
